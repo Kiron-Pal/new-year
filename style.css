@@ -193,7 +193,11 @@ header .banner-container {
     color: gray;
 }
 .motivation-container {
- 
+    background-image: url("gradient3.png"), url("watch.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    align-content: center;
+    border-radius: 8px;
     
 
 }
@@ -202,11 +206,6 @@ header .banner-container {
     
     color: white;
     margin: 0 250px;
-       background-image: url("images/gradient3.png"), url("images/watch.png");
-    background-repeat: no-repeat;
-    background-position: center center;
-    align-content: center;
-    border-radius: 8px;
 }
 .positive-head {
     font-size: 40px;
